@@ -33,10 +33,10 @@
 ## Version: @project-version@
 
 localization.en.lua
-localization.kr.lua
-localization.tw.lua
-localization.cn.lua
-localization.ru.lua
+localization.kr.lua [AllowLoadTextLocale koKR]
+localization.tw.lua [AllowLoadTextLocale zhTW]
+localization.cn.lua [AllowLoadTextLocale zhCN]
+localization.ru.lua [AllowLoadTextLocale ruRU]
 
 VaultoftheIncarnates\Eranog.lua
 VaultoftheIncarnates\Terros.lua
