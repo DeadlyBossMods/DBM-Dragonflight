@@ -1,5 +1,8 @@
 package-as: DBM-Raids-Dragonflight
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
   DBM-Raids-Dragonflight/DBM-DragonIsles: DBM-DragonIsles
   DBM-Raids-Dragonflight/DBM-Raids-Dragonflight: DBM-Raids-Dragonflight
