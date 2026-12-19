@@ -33,16 +33,16 @@ L= DBM:GetModLocalization(2491)
 
 L:SetTimerLocalization({
 	timerDamageCD = "Урон (%s)",
-	timerAvoidCD = "Избежание (%s)",
+	timerAvoidCD = "Избежать (%s)",
 	timerUltimateCD = "Ультимейт (%s)",
 	timerAddEnrageCD = "Ярость (%s)"
 })
 
 L:SetOptionLocalization({
-	timerDamageCD = "Показывать таймеры для атак с уроном на цели: $spell:382563, $spell:373678, $spell:391055, $spell:373487",
-	timerAvoidCD = "Показывать таймеры для атак, которые можно избежать: $spell:373329, $spell:391019, $spell:395893, $spell:390920",
-	timerUltimateCD = "Показывать таймеры для ультимативных атак на 100 энергии: $spell:374022, $spell:372456, $spell:374691, $spell:374215",
-	timerAddEnrageCD = "Показывать таймеры ярости только на эпохальном уровне сложности"
+	timerDamageCD = "Таймеры атак с уроном: $spell:382563, $spell:373678, $spell:391055, $spell:373487",
+	timerAvoidCD = "Таймеры избегаемых атак: $spell:373329, $spell:391019, $spell:395893, $spell:390920",
+	timerUltimateCD = "Таймеры ультимативных атак (100 энергии): $spell:374022, $spell:372456, $spell:374691, $spell:374215",
+	timerAddEnrageCD = "Таймеры ярости аддов (только эпохальный режим)"
 })
 
 L:SetMiscLocalization({
@@ -68,7 +68,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2499)
 
 L:SetOptionLocalization({
-	SetBreathToBait = "Настроить таймеры дыхания во время переходных фаз так, чтобы они истекали в зависимости от времени байта, а не от времени каста (оповещения по-прежнему будут срабатывать при касте дыхания)"
+	SetBreathToBait = "Таймеры дыхания в переходных фазах истекают к моменту байта, а не каста (предупреждения — по-прежнему по касту)"
 })
 
 L:SetMiscLocalization({
@@ -97,7 +97,7 @@ L:SetGeneralLocalization({
 L= DBM:GetModLocalization(2529)
 
 L:SetOptionLocalization({
-	AdvancedBossFiltering	= "Активно сканировать расстояние до каждого из боссов на 1-й фазе и автоматически скрывать определенные оповещения и таймеры исчезновения для босса, рядом с которым Вы НЕ находитесь (расстояние более 43 м.)"
+	AdvancedBossFiltering	= "Постоянно проверять дистанцию до боссов на 1-й фазе и скрывать отдельные предупреждения и таймеры того, кто дальше 43 м от Вас"
 })
 
 ---------------------------
@@ -119,7 +119,7 @@ L:SetTimerLocalization{
 }
 
 L:SetOptionLocalization({
-	timerGuardsandHuntsmanCD	= "Отсчет времени до новых Охотников или Стражей, взбирающихся на стены"
+	timerGuardsandHuntsmanCD	= "Таймер появления охотников и стражей на стенах"
 })
 
 L:SetMiscLocalization({
@@ -133,10 +133,10 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2525)
 
 L:SetOptionLocalization({
-	TankSwapBehavior	= "Установить режим мода при смене танков",
-	OnlyIfDanger		= "Показывать предупреждение о таунте только в том случае, если другой танк собирается принять на себя $spell:407547 или $spell:407597",
-	MinMaxSoak			= "Показывать предупреждение о таунте после первой комбо-атаки или если другой танк собирается принять на себя $spell:407547 или $spell:407597",
-	DoubleSoak			= "Показывать предупреждение о таунте после завершения комбо-атаки или если другой танк собирается принять на себя $spell:407547 или $spell:407597"--По умолчанию
+	TankSwapBehavior	= "Режим смены танков",
+	OnlyIfDanger		= "Предупреждение о таунте, только если другой танк получит $spell:407547 или $spell:407597",
+	MinMaxSoak			= "Предупреждение о таунте после 1-й комбо-атаки или если другой танк получит $spell:407547 или $spell:407597",
+	DoubleSoak			= "Предупреждение о таунте после всего комбо или если другой танк получит $spell:407547 или $spell:407597"--По умолчанию
 })
 
 L:SetMiscLocalization({
@@ -174,14 +174,14 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2520)
 
 L:SetOptionLocalization({
-	InfoFrameBehaviorTwo	= "Установить режим мода для отслеживания стаков на инфофрейме",
-	OblivionOnly			= "Показывать только стаки $spell:401951 (фазы 1, 2 и 3)",--По умолчанию
-	HowlOnly				= "Показывать только стаки $spell:401383 (1-я фаза, в остальных случаях закрывается)",
-	Hybrid					= "Показывать стаки $spell:401383 на 1-й фазе и стаки $spell:401951 на фазах 2 и 3"
+	InfoFrameBehaviorTwo	= "Режим отслеживания стаков на инфофрейме",
+	OblivionOnly			= "Только стаки $spell:401951 (фазы 1–3)",--По умолчанию
+	HowlOnly				= "Только стаки $spell:401383 (1-я фаза, иначе скрывать)",
+	Hybrid					= "Стаки $spell:401383 в 1-й фазе, $spell:401951 — в фазах 2 и 3"
 })
 
 L:SetMiscLocalization({
-	EarlyStaging			= "Фаза завершилась досрочно из-за предела здоровья"
+	EarlyStaging			= "Фаза завершена досрочно по порогу здоровья"
 })
 
 -------------
@@ -257,7 +257,7 @@ L= DBM:GetModLocalization(2565)
 
 L:SetMiscLocalization({
 	TreeForm			= "Форма дерева",
-	MoonkinForm			= "Форма Лунного совуха",
+	MoonkinForm			= "Форма совуха",
 	Feathers			= "Перья"
 })
 
@@ -275,8 +275,8 @@ L:SetWarningLocalization{
 }
 
 L:SetOptionLocalization{
-	warnMythicDebuffs			= "Показывать предупреждение о наложении дебаффов $spell:428988 и $spell:428970 (с подсчетом)",
-	timerMythicDebuffs			= "Отсчет времени (с подсчетом) до дебаффов $spell:428988 и $spell:428970"
+	warnMythicDebuffs			= "Предупреждение о дебаффах $spell:428988 и $spell:428970 (с подсчётом)",
+	timerMythicDebuffs			= "Таймер дебаффов $spell:428988 и $spell:428970 (с подсчётом)"
 }
 
 -------------
