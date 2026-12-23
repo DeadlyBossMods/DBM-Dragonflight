@@ -32,17 +32,17 @@ local L
 L= DBM:GetModLocalization(2491)
 
 L:SetTimerLocalization({
-	timerDamageCD = "Урон (%s)",
-	timerAvoidCD = "Избежать (%s)",
-	timerUltimateCD = "Ультимейт (%s)",
-	timerAddEnrageCD = "Ярость (%s)"
+	timerDamageCD 		= "Урон (%s)",
+	timerAvoidCD 		= "Избежать (%s)",
+	timerUltimateCD 	= "Ультимейт (%s)",
+	timerAddEnrageCD 	= "Ярость (%s)"
 })
 
 L:SetOptionLocalization({
-	timerDamageCD = "Таймеры атак с уроном: $spell:382563, $spell:373678, $spell:391055, $spell:373487",
-	timerAvoidCD = "Таймеры избегаемых атак: $spell:373329, $spell:391019, $spell:395893, $spell:390920",
-	timerUltimateCD = "Таймеры ультимативных атак (100 энергии): $spell:374022, $spell:372456, $spell:374691, $spell:374215",
-	timerAddEnrageCD = "Таймеры ярости аддов (только эпохальный режим)"
+	timerDamageCD 		= "Таймеры атак с уроном: $spell:382563, $spell:373678, $spell:391055, $spell:373487",
+	timerAvoidCD 		= "Таймеры избегаемых атак: $spell:373329, $spell:391019, $spell:395893, $spell:390920",
+	timerUltimateCD 	= "Таймеры ультимативных атак (100 энергии): $spell:374022, $spell:372456, $spell:374691, $spell:374215",
+	timerAddEnrageCD 	= "Таймеры ярости аддов (только эпох. режим)"
 })
 
 L:SetMiscLocalization({
@@ -68,13 +68,13 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2499)
 
 L:SetOptionLocalization({
-	SetBreathToBait = "Таймеры дыхания в переходных фазах истекают к моменту байта, а не каста (предупреждения — по-прежнему по касту)"
+	SetBreathToBait 	= "Таймеры дыхания в переходных фазах истекают к моменту байта, а не каста (предупреждения — по-прежнему по касту)"
 })
 
 L:SetMiscLocalization({
-	negative = "отрицательную",
-	positive = "положительную",
-	BreathEmote	= "Рашагет делает глубокий вдох..."
+	negative 		= "отрицательную",
+	positive 		= "положительную",
+	BreathEmote		= "Рашагет делает глубокий вдох..."
 })
 
 -------------
@@ -83,7 +83,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("VaultoftheIncarnatesTrash")
 
 L:SetGeneralLocalization({
-	name =	"Трэш: Хранилище Воплощений"
+	name 	= "Трэш: Хранилище Воплощений"
 })
 
 ---------------------------
@@ -106,7 +106,7 @@ L:SetOptionLocalization({
 L= DBM:GetModLocalization(2530)
 
 L:SetMiscLocalization({
-	SafeClear		= "Безопасная очистка"
+	SafeClear	= "Безопасная очистка"
 })
 
 ---------------------------
@@ -123,8 +123,8 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	northWall		= "Помощники вождя поднимаются на северное укрепление!",
-	southWall		= "Помощники вождя поднимаются на южное укрепление!"
+	northWall	= "Помощники вождя поднимаются на северное укрепление!",
+	southWall	= "Помощники вождя поднимаются на южное укрепление!"
 })
 
 ---------------------------
@@ -181,7 +181,7 @@ L:SetOptionLocalization({
 })
 
 L:SetMiscLocalization({
-	EarlyStaging			= "Фаза завершена досрочно по порогу здоровья"
+	EarlyStaging		= "Фаза завершена досрочно по порогу здоровья"
 })
 
 -------------
@@ -190,7 +190,7 @@ L:SetMiscLocalization({
 L = DBM:GetModLocalization("AberrusTrash")
 
 L:SetGeneralLocalization({
-	name =	"Трэш: Аберрий, Затененное Горнило"
+	name 	= "Трэш: Аберрий, Затененное Горнило"
 })
 
 ---------------------------
@@ -212,7 +212,7 @@ L:SetGeneralLocalization({
 L= DBM:GetModLocalization(2557)
 
 L:SetMiscLocalization({
-	DebuffSoaks			= "Поглощение дебаффов (%s)"
+	DebuffSoaks		= "Поглощение дебаффов (%s)"
 })
 
 ---------------------------
@@ -221,7 +221,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2555)
 
 L:SetMiscLocalization({
-	Ducks		= "Утки (%s)"
+	Ducks	= "Утки (%s)"
 })
 
 ---------------------------
@@ -242,7 +242,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2556)
 
 L:SetMiscLocalization({
-	Threads			= "Нити (%s)"
+	Threads		= "Нити (%s)"
 })
 
 ---------------------------
@@ -256,9 +256,9 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2565)
 
 L:SetMiscLocalization({
-	TreeForm			= "Форма дерева",
-	MoonkinForm			= "Форма совуха",
-	Feathers			= "Перья"
+	TreeForm		= "Форма дерева",
+	MoonkinForm		= "Форма совуха",
+	Feathers		= "Перья"
 })
 
 ---------------------------
@@ -267,16 +267,16 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2519)
 
 L:SetTimerLocalization{
-	timerMythicDebuffs			= "Клетки (%s)"
+	timerMythicDebuffs	= "Клетки (%s)"
 }
 
 L:SetWarningLocalization{
-	warnMythicDebuffs			= "Клетки (%s)"
+	warnMythicDebuffs	= "Клетки (%s)"
 }
 
 L:SetOptionLocalization{
-	warnMythicDebuffs			= "Предупреждение о дебаффах $spell:428988 и $spell:428970 (с подсчётом)",
-	timerMythicDebuffs			= "Таймер дебаффов $spell:428988 и $spell:428970 (с подсчётом)"
+	warnMythicDebuffs	= "Предупреждение о дебаффах $spell:428988 и $spell:428970 (с подсчётом)",
+	timerMythicDebuffs	= "Таймер дебаффов $spell:428988 и $spell:428970 (с подсчётом)"
 }
 
 -------------
@@ -285,9 +285,9 @@ L:SetOptionLocalization{
 L = DBM:GetModLocalization("AmirdrassilTrash")
 
 L:SetGeneralLocalization({
-	name =	"Трэш: Амирдрассил, Надежда Сна"
+	name 	= "Трэш: Амирдрассил, Надежда Сна"
 })
 
 L:SetMiscLocalization({
-	FyrakkRP			= "Это опять вы. Как жаль, что нет времени вами заняться."
+	FyrakkRP	= "Это опять вы. Как жаль, что нет времени вами заняться."
 })
